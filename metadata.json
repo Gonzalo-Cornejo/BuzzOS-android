@@ -1,0 +1,8 @@
+{
+  "name": "BuzzOS Launcher",
+  "description": "Launcher personalizable para Android inspirado en Buzz Launcher con múltiples escritorios (1 a 10), acceso a Google Noticias por gestos, menú alfabético A-Z en cuadrícula o lista, paquetes de iconos y temas de terceros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
